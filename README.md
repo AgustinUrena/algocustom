@@ -8,7 +8,7 @@ Describe a trading strategy in plain language and get a working **MetaTrader 5 b
 
 ## Demo
 
-
+https://github.com/user-attachments/assets/34b73a0d-f6f0-470d-b707-b24d9e451507
 
 ## What it is
 
